@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enfermeira Profissional - Cuidado e Dedicação</title>
+    <meta name="description" content="Perfil profissional de Enfermagem focado em cuidado humanizado, assistência hospitalar e home care. Confira minha trajetória e competências.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #0077b6;   /* Azul Profissional */
+            --secondary-color: #00b4d8; /* Azul Claro Saúde */
+            --accent-color: #fb8500;    /* Laranja para CTA (Destaque) */
+            --bg-light: #f8fbff;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: var(--text-dark); background-color: var(--white); }
+        .container { max-width: 1000px; margin: auto; padding: 0 20px; }
+        
+        /* --- Header --- */
+        header { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(5px); padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .nav-content { display: flex; justify-content: space-between; align-items: center; }
+        .coren-tag { background: var(--primary-color); color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+        
+        /* --- Hero Section --- */
+        .hero { padding: 160px 0 80px; background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%); text-align: center; }
+        .hero-img { width: 180px; height: 180px; border-radius: 50%; border: 5px solid var(--white); box-shadow: 0 10px 20px rgba(0,0,0,0.1); margin-bottom: 20px; object-fit: cover; }
+        .hero h1 { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin: 0 auto 30px; }
+        
+        /* --- Botões --- */
+        .btn { display: inline-block; padding: 14px 30px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: 0.3s; cursor: pointer; border: none; }
+        .btn-primary { background: var(--primary-color); color: var(--white); }
+        .btn-primary:hover { background: var(--secondary-color); transform: translateY(-2px); }
+        .btn-whatsapp { background: #25d366; color: white; display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 20px; }
+        .btn-whatsapp:hover { background: #1eb954; transform: scale(1.05); }
+
+        /* --- Seções Gerais --- */
+        section { padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2rem; color: var(--primary-color); position: relative; padding-bottom: 10px; }
+        .section-title h2::after { content: ''; width: 60px; height: 4px; background: var(--secondary-color); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+        /* --- Grid de Habilidades --- */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .skill-card { background: var(--bg-light); padding: 25px; border-radius: 12px; text-align: center; transition: 0.3s; border-bottom: 3px solid transparent; }
+        .skill-card:hover { border-bottom-color: var(--primary-color); transform: translateY(-5px); }
+        .skill-card i { font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 15px; }
+        .skill-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+
+        /* --- Timeline (Experiência e Formação) --- */
+        .timeline { position: relative; max-width: 800px; margin: 0 auto; }
+        .timeline-item { padding: 20px; border-left: 3px solid var(--secondary-color); position: relative; margin-bottom: 20px; background: var(--bg-light); border-radius: 0 10px 10px 0; }
+        .timeline-item::before { content: ''; position: absolute; width: 15px; height: 15px; background: var(--primary-color); border-radius: 50%; left: -9px; top: 25px; }
+        .timeline-date { font-weight: 700; color: var(--primary-color); font-size: 0.9rem; }
+        .timeline-title { font-weight: 600; font-size: 1.1rem; margin: 5px 0; }
+
+        /* --- Seção Contato Magnética --- */
+        #contato { background: var(--primary-color); color: white; text-align: center; }
+        #contato h2 { color: white; }
+        .contact-info { margin-top: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+        .contact-item { font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
+        .contact-item i { color: var(--secondary-color); }
+
+        footer { padding: 30px 0; text-align: center; background: #f1f5f9; font-size: 0.9rem; color: var(--text-light); }
+
+        /* --- Responsividade --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .section-title h2 { font-size: 1.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <div class="logo"><strong>ENF.</strong> PROFISSIONAL</div>
+            <div class="coren-tag">COREN-123.456-ENF</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container">
+                <img src="enfermeira.jpg" alt="Foto Profissional" class="hero-img">
+                <h1>Tayna Lacerda</h1>
+                <p>Enfermeira | Especialista em Cuidado Humanizado e Assistência Crítica.</p>
+                <a href="#contato" class="btn btn-primary">DISPONÍVEL PARA PLANTÕES</a>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Sobre Mim</h2>
+                </div>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+                    Profissional dedicado(a) com mais de 12 anos de experiência na área da saúde. Foco total na segurança do paciente, ética profissional e atendimento humanizado. Experiência sólida em ambientes hospitalares de alta complexidade, sempre priorizando o trabalho em equipe e a excelência nos protocolos de biossegurança.
+                </p>
+            </div>
+        </section>
+
+        <section id="habilidades" style="background-color: var(--white);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Minhas Competências</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-solid fa-pills"></i>
+                        <h3>Medicamentos</h3>
+                        <p>Administração segura e cálculo de dosagens.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <h3>Sinais Vitais</h3>
+                        <p>Monitorização e triagem minuciosa.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-kit-medical"></i>
+                        <h3>Curativos</h3>
+                        <p>Técnicas assépticas e cuidados com feridas.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-shield-virus"></i>
+                        <h3>Biossegurança</h3>
+                        <p>Domínio total de protocolos e EPIs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" style="background-color: var(--bg-light);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Experiência Profissional</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2021 - Presente</div>
+                        <div class="timeline-title">Hospital Central de Referência</div>
+                        <p>Enfermeiro(a) Assistencial na Unidade de Terapia Intensiva (UTI). Supervisão de equipe técnica e cuidados diretos a pacientes críticos.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018 - 2021</div>
+                        <div class="timeline-title">Clínica Saúde & Vida</div>
+                        <p>Atuação no setor de Emergência e Pronto Atendimento. Triagem (Protocolo de Manchester) e medicação.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Formação e Cursos</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Concluído em 2017</div>
+                        <div class="timeline-title">Graduação em Enfermagem</div>
+                        <p>Universidade Federal do Estado - [UF]</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Certificação</div>
+                        <div class="timeline-title">Suporte Avançado de Vida (BLS/ACLS)</div>
+                        <p>Instituição de Treinamento em Saúde - Atualizado em 2024.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container">
+                <h2>Vamos trabalhar juntos?</h2>
+                <p>Estou disponível para novas oportunidades em Hospitais, Clínicas ou Home Care.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item"><i class="fa-solid fa-envelope"></i> taynalacerda@profissional.com</div>
+                    <div class="contact-item"><i class="fa-solid fa-location-dot"></i> Rio de Janeiro, RJ</div>
+                </div>
+
+                <a href="https://wa.me/5521974477338?text=Olá!%20Vi%20seu%20currículo%20online%20e%20gostaria%20de%20conversar." target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> ENTRAR EM CONTATO AGORA
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Tayna Lacerda. Todos os direitos reservados.</p>
+            <p style="margin-top: 10px;">Desenvolvido por <a href="https://www.tracaoweb.com.br" class="footerp" target="_blank">Tração Web 💻🌐</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
